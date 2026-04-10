@@ -1,0 +1,32 @@
+{
+  "name": "aquamarket-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev":          "tsx watch src/index.ts",
+    "build":        "tsc",
+    "start":        "node dist/index.js",
+    "db:generate":  "drizzle-kit generate",
+    "db:migrate":   "drizzle-kit migrate",
+    "db:studio":    "drizzle-kit studio"
+  },
+  "dependencies": {
+    "@fastify/cors":       "^9.0.0",
+    "@fastify/jwt":        "^8.0.0",
+    "@fastify/multipart":  "^8.3.0",
+    "bullmq":              "^5.8.0",
+    "cloudinary":          "^2.3.0",
+    "drizzle-orm":         "^0.31.0",
+    "fastify":             "^4.27.0",
+    "ioredis":             "^5.4.0",
+    "postgres":            "^3.4.0",
+    "twilio":              "^5.2.0"
+  },
+  "devDependencies": {
+    "@types/node":  "^20.0.0",
+    "drizzle-kit":  "^0.22.0",
+    "tsx":          "^4.11.0",
+    "typescript":   "^5.4.0"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "aquamarket",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend":  "cd backend  && npm run dev",
+    "install:all":  "npm i --prefix frontend && npm i --prefix backend"
+  }
+}
